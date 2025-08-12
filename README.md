@@ -1,3 +1,8 @@
+forked from https://github.com/Yiming-M/CLIP-EBC
+
+
+
+
 # 🚀 CLIP-EBC 
 
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/clip-ebc-clip-can-count-accurately-through/crowd-counting-on-ucf-qnrf)](https://paperswithcode.com/sota/crowd-counting-on-ucf-qnrf?p=clip-ebc-clip-can-count-accurately-through)
